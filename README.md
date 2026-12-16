@@ -15,3 +15,8 @@
 - View Student Details
 - Update Student
 - Delete Student
+
+## Development Workflow
+
+New features are developed in separate Git branches
+and merged into the main branch after testing.
