@@ -1,0 +1,1 @@
+﻿This is the README file for the Student Management Web Application. This application is built using the ASP.NET Core MVC framework and provides functionalities to manage student records, including adding, updating, deleting, and viewing student information.
