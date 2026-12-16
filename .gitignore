@@ -1,0 +1,24 @@
+﻿
+# Visual Studio local settings
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Temporary files
+*.cache
+*.tmp
+
+# Log files
+*.log
+
+# Operating system files
+Thumbs.db
+.DS_Store

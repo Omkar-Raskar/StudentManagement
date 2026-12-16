@@ -1,0 +1,112 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="StudentManagement.Web.SiteMaster" %>
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head runat="server">
+
+    <title>Student Management System</title>
+
+    <asp:ContentPlaceHolder
+        ID="HeadContent"
+        runat="server">
+    </asp:ContentPlaceHolder>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+
+        .header {
+            background-color: #263849;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .navigation {
+            background-color: #34495e;
+            padding: 15px;
+        }
+
+        .navigation a {
+            color: white;
+            margin-right: 25px;
+            text-decoration: none;
+        }
+
+        .content {
+            padding: 25px;
+            min-height: 400px;
+        }
+
+        .footer {
+            background-color: #263849;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <form id="form1" runat="server">
+
+        <!-- Common Header -->
+        <div class="header">
+
+            <h1>Student Management System</h1>
+
+        </div>
+
+        <!-- Common Navigation -->
+        <div class="navigation">
+
+            <asp:HyperLink
+                ID="lnkHome"
+                runat="server"
+                NavigateUrl="~/Default.aspx"
+                Text="Home" />
+
+            <asp:HyperLink
+                ID="lnkRegister"
+                runat="server"
+                NavigateUrl="~/StudentRegistration.aspx"
+                Text="Register Student" />
+
+            <asp:HyperLink
+                ID="lnkStudents"
+                runat="server"
+                NavigateUrl="~/StudentList.aspx"
+                Text="Student List" />
+
+        </div>
+
+        <!-- Page Specific Content -->
+        <div class="content">
+
+            <asp:ContentPlaceHolder
+                ID="MainContent"
+                runat="server">
+            </asp:ContentPlaceHolder>
+
+        </div>
+
+        <!-- Common Footer -->
+        <div class="footer">
+
+            <p>Student Management System | Copyright 2026</p>
+
+        </div>
+
+    </form>
+
+</body>
+
+</html>
